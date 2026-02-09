@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+  <title>Case Royale</title>
+</head>
+
+<body>
+  <div class="app">
+
+    <header>
+      <h1>💎 Case Royale</h1>
+      <div id="balance">0 💰</div>
+    </header>
+
+    <div class="menu">
+      <button onclick="openCase()">🎁 Открыть кейс</button>
+      <button onclick="spinSlot()">🎰 Слот</button>
+      <button onclick="buyCoins()">⭐ Купить монеты</button>
+    </div>
+
+    <div id="gameArea"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
